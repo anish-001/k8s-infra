@@ -28,3 +28,7 @@ terraform.rc
 # macOS system files
 .DS_Store
 **/.DS_Store
+
+# Docker Compose
+Docker-compose/
+
